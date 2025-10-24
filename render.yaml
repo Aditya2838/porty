@@ -1,0 +1,10 @@
+# Exported from Render on 2025-09-23T09:21:41Z
+version: "1"
+services:
+  - type: web
+    name: popo
+    runtime: static
+    repo: https://github.com/Aditya2838/popo
+    buildCommand: npm install && npm run build
+    staticPublishPath: out
+    autoDeploy: true
